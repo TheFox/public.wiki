@@ -1,3 +1,3 @@
 Welcome to the public wiki.
 
-See [Detail](Detail) or <Detail>s or <./Detail>s for more details.
+See [Detail](Detail) for more details.
