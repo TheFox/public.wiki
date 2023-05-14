@@ -1,2 +1,2 @@
-- Home
-- Detail
+- <Home>
+- <Detail>
