@@ -1,2 +1,2 @@
-- [[Home]]
-- [[Detail]]
+- [[Home page|Home]]
+- [[Details Page|Detail]]
